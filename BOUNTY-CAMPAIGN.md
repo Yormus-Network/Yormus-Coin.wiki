@@ -6,8 +6,8 @@ Get ready to embark on an exciting journey with Yormus! We're thrilled to announ
 
 **Campaign Details:**
 
-- **Duration:** [Start Date] to [End Date]
-- **Total Bounty Pool:** [Total Number of YMS Tokens Allocated for the Campaign]
+- **Duration:** 04.28.2024 to 05.28.2024
+- **Total Bounty Pool:** 1,000,000 YRMS
 - **Campaign Categories:** 
   1. Social Media: Spread the word about Yormus on your social media platforms.
   2. Content Creation: Create engaging content such as articles, blog posts, videos, and graphics about Yormus.
@@ -47,6 +47,4 @@ For more information and updates, visit our website and stay tuned for the offic
 
 Warm regards,
 
-[Your Project Team]
-
-[Website Link] | [Telegram Group Link] | [Twitter Profile Link] | [GitHub Repository Link]
+Yormus Team
